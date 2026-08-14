@@ -1,163 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NICSON LLC | Event Ticketing Solutions</title>
-  <meta name="description" content="NICSON LLC provides end-to-end event ticketing logistics, inventory management, and distribution solutions for corporate clients and event organizers.">
+  <title>NICSON LLC — Enterprise Ticketing Solutions & Inventory Logistics</title>
+  <meta name="description" content="NICSON LLC provides end-to-end ticketing infrastructure, inventory allocation, and secondary market distribution for corporate clients and event organizers.">
+  
+  <!-- Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+            }
+          }
+        }
+      }
+    }
+  </script>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    }
     body {
-      background: radial-gradient(circle at top right, #1e1b4b, #0f172a 60%, #020617);
-      color: #f8fafc;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      padding: 40px 20px;
+      background-color: #030712;
+      color: #f3f4f6;
     }
-    .container {
-      max-width: 520px;
-      width: 100%;
-      background: rgba(30, 41, 59, 0.7);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 24px;
-      padding: 48px 36px;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-      margin-top: auto;
-      margin-bottom: auto;
+    .gradient-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.18), transparent 60%);
     }
-    h1 {
-      font-size: 2.5rem;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
-      background: linear-gradient(to right, #ffffff, #94a3b8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .glass-card {
+      background: rgba(17, 24, 39, 0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
-    p.desc {
-      color: #94a3b8;
-      font-size: 1rem;
-      line-height: 1.6;
-      margin-bottom: 32px;
-    }
-    .divider {
-      height: 1px;
-      background: rgba(255, 255, 255, 0.08);
-      margin-bottom: 32px;
-    }
-    .btn-group {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: linear-gradient(135deg, #3b82f6, #6366f1);
-      color: #ffffff;
-      text-decoration: none;
-      padding: 14px 20px;
-      border-radius: 12px;
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: all 0.2s ease;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-    }
-    .btn:hover {
-      opacity: 0.95;
-      transform: translateY(-1px);
-    }
-    .btn-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-    .contact-link {
-      display: flex;
-      justify-content: center;
-      margin-top: 32px;
-    }
-    .contact-link a {
-      color: #94a3b8;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.9rem;
-      transition: color 0.2s;
-    }
-    .contact-link a:hover {
-      color: #ffffff;
-    }
-    footer {
-      text-align: center;
-      color: #64748b;
-      font-size: 0.8rem;
-      margin-top: 40px;
-      line-height: 1.8;
-    }
-    footer a {
-      color: #64748b;
-      text-decoration: none;
-    }
-    footer a:hover {
-      color: #94a3b8;
+    .glass-card:hover {
+      border-color: rgba(99, 102, 241, 0.3);
     }
   </style>
 </head>
-<body>
+<body class="min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
 
-  <div class="container">
-    <h1>NICSON LLC</h1>
-    <p class="desc">
-      We provide end-to-end ticketing management, primary/secondary market allocation, and inventory logistics for corporate clients, promoters, and event organizers worldwide.
-    </p>
+  <!-- Background Glow -->
+  <div class="fixed inset-0 gradient-glow pointer-events-none"></div>
 
-    <div class="divider"></div>
-
-    <div class="btn-group">
-      <a href="mailto:support@nicson.eu" class="btn">
-        <span>Services Overview</span>
-        <span>&rarr;</span>
-      </a>
-      <div class="btn-row">
-        <a href="mailto:support@nicson.eu" class="btn">
-          <span>Partner Program</span>
-          <span>&rarr;</span>
-        </a>
-        <a href="mailto:support@nicson.eu" class="btn">
-          <span>Contact Us</span>
-          <span>&rarr;</span>
+  <!-- Navigation Bar -->
+  <header class="relative z-10 border-b border-gray-800/60 backdrop-blur-md sticky top-0 bg-[#030712]/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 to-blue-500 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-500/20">
+          N
+        </div>
+        <span class="font-bold text-lg tracking-tight text-white">NICSON LLC</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
+        <a href="#services" class="hover:text-white transition-colors">Services</a>
+        <a href="#solutions" class="hover:text-white transition-colors">Solutions</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+      <div>
+        <a href="mailto:support@nicson.eu" class="inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-indigo-600 rounded-lg hover:bg-indigo-500 transition-all shadow-md shadow-indigo-600/20">
+          Inquire Now
         </a>
       </div>
     </div>
+  </header>
 
-    <div class="contact-link">
-      <a href="mailto:support@nicson.eu">
-        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-        </svg>
-        support@nicson.eu
-      </a>
+  <!-- Hero Section -->
+  <main class="relative z-10 flex-grow">
+    <section class="max-w-5xl mx-auto px-6 pt-24 pb-20 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-300 text-xs font-medium mb-8">
+        <span class="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span>
+        Global Ticketing Infrastructure & Advisory
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+        Modern Liquidity & Logistics for <br>
+        <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-blue-400 to-indigo-200">
+          Live Entertainment Events
+        </span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-400 mb-10 leading-relaxed">
+        NICSON LLC delivers specialized inventory management, secondary market distribution, and structured settlement operations for international organizers, corporate entities, and institutional partners.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="mailto:support@nicson.eu" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white text-gray-950 font-semibold text-sm hover:bg-gray-100 transition-all shadow-lg">
+          Contact Operations Team
+        </a>
+        <a href="#services" class="w-full sm:w-auto px-7 py-3.5 rounded-xl glass-card text-gray-300 font-semibold text-sm hover:text-white transition-all">
+          Explore Solutions &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="max-w-6xl mx-auto px-6 py-16 border-t border-gray-800/60">
+      <div class="mb-12 text-center">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Capabilities</h2>
+        <p class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Structured Market Infrastructure</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="glass-card p-8 rounded-2xl transition-all duration-200">
+          <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6 font-semibold">
+            01
+          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Multi-Market Distribution</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Dynamic inventory routing across primary and secondary verified ticketing exchanges to optimize reach, demand matching, and global liquidity.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card p-8 rounded-2xl transition-all duration-200">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-6 font-semibold">
+            02
+          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Logistics & Box-Office Operations</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Institutional verification workflows, third-party authentication management, and reliable box-office handoff protocols for major international venues.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card p-8 rounded-2xl transition-all duration-200">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-6 font-semibold">
+            03
+          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Corporate Advisory</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Tailored consultation, event yield modeling, and risk mitigation strategies for enterprises acquiring high-volume hospitality assets.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-16">
+      <div class="glass-card p-10 rounded-3xl text-center relative overflow-hidden">
+        <h3 class="text-2xl font-bold text-white mb-3">Partner with NICSON LLC</h3>
+        <p class="text-sm text-gray-400 max-w-xl mx-auto mb-6">
+          For corporate inquiries, partner integrations, or ticketing management inquiries, contact our desk directly.
+        </p>
+        <a href="mailto:support@nicson.eu" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm transition-all shadow-lg shadow-indigo-600/30">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          support@nicson.eu
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="relative z-10 border-t border-gray-800/60 bg-[#020617] text-gray-500 text-xs py-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="text-gray-400 font-medium">NICSON LLC</p>
+        <p class="text-gray-600 mt-1">&copy; 2026 NICSON LLC. All rights reserved.</p>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#terms" class="hover:text-gray-300 transition-colors">Terms of Service</a>
+        <a href="#privacy" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+        <a href="mailto:support@nicson.eu" class="hover:text-gray-300 transition-colors">Contact</a>
+      </div>
     </div>
-  </div>
-
-  <footer>
-    <p>&copy; 2026 NICSON LLC. All rights reserved.</p>
-    <p><a href="#terms">Terms of Service</a> &nbsp;|&nbsp; <a href="#privacy">Privacy Policy</a></p>
   </footer>
 
 </body>
